@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="『それは仕様です。』のプライバシーポリシー。端末内の情報、ランキング（匿名アカウント・Cloud Firestore）で扱う情報、広告（Google AdMob）、削除方法。">
+    <meta name="theme-color" content="#FFF1D7">
+    <link rel="canonical" href="https://hanageouji58-svg.github.io/app-policies/sorewa/privacy/">
+    <link rel="stylesheet" href="../styles.css">
+    <title>プライバシーポリシー | それは仕様です。</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../"><span>それは仕様です。<small>SOREWA SHIYOU DESU</small></span></a>
+        <nav aria-label="主要メニュー">
+          <a href="../">アプリ案内</a>
+          <a href="../privacy/" aria-current="page">プライバシー</a>
+          <a href="../support/">サポート</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Privacy Policy</p>
+        <h1>プライバシーポリシー</h1>
+        <p class="lede">『それは仕様です。』（以下「本アプリ」）で扱う情報と、その使い方をご説明します。運営者：hanageouji58-svg</p>
+        <p class="meta">制定日：2026-12-11 ／ 最終更新日：2026-12-11</p>
+      </section>
+
+      <section class="card">
+        <h2>要点</h2>
+        <ul>
+          <li>ゲームを終えて自己ベスト（または今週のベスト）を更新すると、ランキングへ自動で送信されます。参加を選ぶ画面はありません。送るのは、表示名、スコア、最高到達種などです。</li>
+          <li>ランキングのために、Firebase Authentication の匿名アカウントを使います。氏名・メールアドレス・電話番号は取得せず、ログインも不要です。</li>
+          <li>表示名は、アプリが用意した言葉の組み合わせから選ぶ方式です。自由に文字を入力することはできません。</li>
+          <li>無料で遊べるよう、Google AdMob のバナー広告を表示します。広告のために、端末や利用の情報が Google へ送られます。</li>
+          <li>アクセス解析は行いません。アプリ内課金もありません。</li>
+          <li>ランキングの記録は、設定の「ランキングから自分の記録を消す」からいつでも削除できます。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>1. 端末内だけに保存する情報</h2>
+        <p>次の情報は、お使いの端末内のアプリの保存領域にのみ保存し、外部へ送信しません。アプリを削除すると消去されます。</p>
+        <ul>
+          <li>自己ベスト、今週のベスト、最高到達種、最高連鎖などの記録</li>
+          <li>図鑑（見つけた種と日付）、実績（達成日）</li>
+          <li>プレイ回数や累計スコアなどの累計記録</li>
+          <li>効果音・BGM・振動の設定</li>
+          <li>直前の顔ぶれ（プレイ中の種の組み合わせ）</li>
+          <li>自分の表示名と、ランキングへの未送信の記録（送れなかった分を次回に再送するための控え）</li>
+        </ul>
+        <p>設定の「記録のリセット」で、ベスト・図鑑・累計記録などの端末内の記録を消せます。これはランキング側の記録には影響しません（ランキングの記録は下記8の方法で削除します）。</p>
+      </section>
+
+      <section>
+        <h2>2. ランキングで扱う情報</h2>
+        <p>本アプリは、ゲームを終えたときに、自己ベスト（総合）または今週のベスト（週間）を更新していれば、ランキングへ自動で送信します。ランキング画面を開いたときも、順位表の取得のために接続します。通信できない場合は、端末に控えを残して次回に再送します。</p>
+        <h3>匿名アカウント</h3>
+        <p>ランキングへの接続時に、Firebase Authentication（Google）で匿名アカウントを作成します。ランダムなIDが付与されるだけで、名前・メールアドレス・電話番号とは結びつきません。</p>
+        <h3>保存する情報（Cloud Firestore）</h3>
+        <p>ランキングの運用のため、Cloud Firestore（Google Firebase）に、総合と週間のそれぞれについて、次の情報を保存します。</p>
+        <ul>
+          <li>表示名（name）：「形容詞＋職種」の組み合わせから選んだ名前（12文字以内）</li>
+          <li>スコア（score）：0〜1,000,000の整数</li>
+          <li>最高到達の段階（maxTier）と、その種の名前（maxSpecies）</li>
+          <li>更新時刻（updatedAt）</li>
+          <li>記録の保存先は、匿名アカウントのIDを名前とした項目です（総合は1件、週間は週ごとに1件）。</li>
+        </ul>
+        <h3>他のプレイヤーに公開される情報</h3>
+        <p>ランキングを見る他のプレイヤーに、順位、表示名、スコア、最高到達種が表示されます。これらの記録は、ランキングのデータとして誰でも読める状態で保存されます（データの名前として匿名アカウントのIDが含まれますが、氏名などとは結びつきません）。</p>
+        <h3>表示名について</h3>
+        <p>表示名は、アプリが用意した言葉の組み合わせ（例：「眠れない」＋「インフラ担当」）から選びます。「設定」の「ランキングの表示名」で、振り直して選び直せます。自由入力はできないため、個人を特定する名前を設定することはありません。</p>
+      </section>
+
+      <section>
+        <h2>3. 広告（Google AdMob）</h2>
+        <p>本アプリは、Google が提供する広告サービス Google AdMob を使い、画面上部にバナー広告を表示します。</p>
+        <h3>外部へ送信する情報</h3>
+        <ul>
+          <li><strong>送信先：</strong>Google LLC（Google AdMob）</li>
+          <li><strong>送信される情報：</strong>広告識別子（IDFA。トラッキングを許可した場合のみ）、IP アドレス、端末の情報（機種、OS、言語、画面の大きさなど）、アプリの情報（アプリのID、バージョン）、広告の表示・タップなどの利用状況、IP アドレスなどから推定されるおおまかな位置</li>
+          <li><strong>利用目的：</strong>広告の配信、広告の効果測定、不正な広告操作の防止。トラッキングを許可した場合は、あなたの興味に合わせた広告の表示</li>
+        </ul>
+        <p>Google による情報の取り扱いは、Google のポリシーに従います。</p>
+        <ul>
+          <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></li>
+          <li><a href="https://policies.google.com/privacy" rel="noopener">Google プライバシー ポリシー</a></li>
+        </ul>
+        <h3>広告の同意とトラッキングの許可</h3>
+        <p>広告の表示の前に、Google の同意管理（User Messaging Platform）で同意の状況を確認します。同意が必要な地域（EEA・英国など）では、起動時に同意の画面が表示され、同意の状況によっては広告が表示されません。同意の見直しが必要な地域では、「設定」に「広告のプライバシー設定」が表示され、いつでも選び直せます。</p>
+        <p>iOS の「App からのトラッキング要求の許可」は、本アプリ自身の機能ではなく、Google の同意メッセージ（広告識別子に関するメッセージ）を通じて表示されます。許可しない場合、広告識別子は送信されず、興味に合わせない広告が表示されます。許可は、iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」でいつでも変更できます。</p>
+      </section>
+
+      <section>
+        <h2>4. アクセス解析・課金</h2>
+        <p>Firebase Analytics などのアクセス解析やクラッシュ解析は、本アプリでは組み込んでいません。アプリ内課金もありません。ただし、広告の SDK（Google AdMob）が、広告の配信や不正防止のために利用状況や診断の情報を取得することがあります（上記3のとおり）。</p>
+      </section>
+
+      <section>
+        <h2>5. 利用目的</h2>
+        <ul>
+          <li>ランキング（総合・週間）の表示と、自分の順位の提示</li>
+          <li>不正なスコアの送信の防止</li>
+          <li>広告の表示（上記3のとおり）</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. 外部サービス（Google / Firebase）</h2>
+        <p>ランキングの提供には、Google の Firebase（Firebase Authentication、Cloud Firestore）を使用します。サービスの提供に必要な範囲で、Google が IP アドレスなどの技術的な情報を処理します。取り扱いは Google のプライバシーポリシーに従います。</p>
+        <ul>
+          <li><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase のプライバシーと情報セキュリティ</a></li>
+          <li><a href="https://policies.google.com/privacy" rel="noopener">Google プライバシー ポリシー</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. 第三者への提供・販売</h2>
+        <p>情報を販売しません。ランキングの情報（スコア・表示名など）は広告には利用しません。上記の広告の情報を除き、サービス提供者である Google 以外の第三者へは提供しません。法令に基づく場合を除きます。</p>
+      </section>
+
+      <section class="card warn">
+        <h2>8. 記録の削除・参加の中止</h2>
+        <ul>
+          <li><strong>アプリ内で削除：</strong>「設定」→「ランキングから自分の記録を消す」を選ぶと、サーバー上の自分の記録（総合と、今週を含む直近約10週分の週間）を削除します。あわせて、端末内の未送信の控えも消します。</li>
+          <li><strong>メールで依頼：</strong><a href="mailto:panelpower.app@gmail.com?subject=%E3%80%90%E3%81%9D%E3%82%8C%E3%81%AF%E4%BB%95%E6%A7%98%E3%81%A7%E3%81%99%E3%80%82%E3%80%91%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E3%81%AE%E8%A8%98%E9%8C%B2%E3%81%AE%E5%89%8A%E9%99%A4%E4%BE%9D%E9%A0%BC">panelpower.app@gmail.com</a> からも依頼できます。直近約10週より前の週間の記録や、匿名アカウントの削除も、ご依頼いただければ運営者が対応します。</li>
+        </ul>
+        <p>アプリ内の削除では、匿名アカウントそのものは削除されません（アカウントには、名前・メールアドレスなどは結びついていません）。端末内の自己ベストなどの記録は残ります。削除したあとにゲームでベストを更新すると、その記録が再びランキングへ送信されます。ランキングに載せたくない場合は、削除のあと、ベストを更新しないでください（あるいはアプリを削除してください）。</p>
+      </section>
+
+      <section>
+        <h2>9. お問い合わせ</h2>
+        <p><a href="mailto:panelpower.app@gmail.com?subject=%E3%80%90%E3%81%9D%E3%82%8C%E3%81%AF%E4%BB%95%E6%A7%98%E3%81%A7%E3%81%99%E3%80%82%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">panelpower.app@gmail.com</a></p>
+      </section>
+
+      <section>
+        <h2>10. ポリシーの変更</h2>
+        <p>本ポリシーは、必要に応じて改定することがあります。内容を変更した場合は、このページに最終更新日とともに掲載します。</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="shell">
+        <nav aria-label="フッターメニュー">
+          <a href="../">アプリ案内</a>
+          <a href="../privacy/" aria-current="page">プライバシー</a>
+          <a href="../support/">サポート</a>
+        </nav>
+        <p>お問い合わせ：<a href="mailto:panelpower.app@gmail.com?subject=%E3%80%90%E3%81%9D%E3%82%8C%E3%81%AF%E4%BB%95%E6%A7%98%E3%81%A7%E3%81%99%E3%80%82%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">panelpower.app@gmail.com</a></p>
+        <p>最終更新日：2026-12-11</p>
+      </div>
+    </footer>
+  </body>
+</html>
