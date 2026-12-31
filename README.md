@@ -21,6 +21,8 @@
 
 ## サイトの方針
 
+`sweets-buster/game/` はスイーツバスターARの紹介ページ（App StoreのマーケティングURL）。ここだけ画像、同梱フォント、JavaScript（three.js）を使う。Cookie、解析、広告、外部からの読み込みはない。素材の許諾は `sweets-buster/game/licenses/` と `vendor/LICENSE`。それ以外のページは次のとおり。
+
 画像、外部フォント、Cookie、アクセス解析、広告、トラッキング、JavaScriptは使用していません。HTMLとCSSだけで表示し、モバイル幅でも読みやすいようにしています。
 
 .github/workflows/pages.yml はGitHub公式のPages Actionsを使う構成です。公開リポジトリを作成して値を確認した後、Pagesの公開元をGitHub Actionsに設定して使用します。Play Consoleのアカウント削除URLには、アプリを再インストールしなくても削除依頼を開始できる、機能する外部ページを登録してください。
