@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#afeaff">
+<title>スイーツバスターAR｜おうちで対戦AR</title>
+<meta name="description" content="スマホを構えて、同じ部屋でお菓子を撃ち合う対戦ARゲーム「スイーツバスターAR」の紹介。">
+<link rel="canonical" href="https://hanageouji58-svg.github.io/app-policies/sweets-buster/game/">
+<link rel="icon" href="assets/chara_gummy.webp">
+<link rel="preload" href="assets/mochiy.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="star" viewBox="0 0 60 60"><path fill="#fffdf2" stroke="#30212b" stroke-width="3.5" stroke-linejoin="round" d="M30 2Q35 25 57 30Q35 35 30 58Q24 35 3 30Q25 25 30 2Z"/></symbol>
+<symbol id="aim" viewBox="0 0 40 40"><g stroke="currentColor" fill="none" stroke-width="4" stroke-linecap="round"><circle cx="20" cy="20" r="14"/><path d="M20 2v8m0 20v8M2 20h8m20 0h8"/></g><circle cx="20" cy="20" r="5" fill="#ff4072"/></symbol>
+</defs></svg>
+<header id="top"><nav aria-label="ページ内メニュー">
+<a class="brand" href="#top" aria-label="スイーツバスター トップ"><svg><use href="#aim"/></svg><span>SWEETS BUSTER</span></a>
+<a href="#characters">キャラ</a><a href="#play">あそび方</a><a href="#items">アイテム</a><a href="#modes">モード</a><a href="details.html" aria-label="ゲームのしくみ"><span>ゲームの</span>しくみ</a>
+</nav></header>
+<main>
+<section class="hero" aria-label="ゲームの紹介">
+<div class="decor" aria-hidden="true">
+<img class="c1" src="assets/icon_fire.webp" alt=""><img class="c2" src="assets/dart_board.webp" alt="">
+<svg class="s1"><use href="#star"/></svg><svg class="s2"><use href="#star"/></svg><svg class="s3"><use href="#star"/></svg><svg class="s4"><use href="#star"/></svg>
+<img class="c3" src="assets/bit_star.webp" alt=""><img class="c4" src="assets/icon_life.webp" alt="">
+</div>
+<div class="intro">
+<div class="copy">
+<h1><img src="assets/logo.webp" alt="スイーツバスター"></h1>
+<p class="catch">自宅が<span>対戦フィールド</span>に</p>
+<p class="lead">スマホでお菓子を撃ち合う対戦AR</p>
+</div>
+<div class="lineup" aria-label="スイーツバスターの5人"><img src="assets/chara_pop.webp" alt="ポップ"><img src="assets/chara_whip.webp" alt="ホイップ"><img src="assets/chara_gummy.webp" alt="グミ"><img src="assets/chara_soda.webp" alt="ソーダ"><img src="assets/chara_candy.webp" alt="キャンディ"></div>
+</div>
+<a class="down" href="#characters" aria-label="キャラクターへ"></a>
+</section>
+<section id="characters" class="block">
+<h2><small>CHARACTERS</small>キャラクター</h2>
+<div id="choices" role="group" aria-label="紹介するキャラクターを選ぶ"></div>
+<div class="profile"><div id="portrait"><div class="viewer" id="viewer">
+<img src="assets/chara_gummy.webp" alt="両こぶしをかまえる、クマのグミ">
+<div class="controls" hidden>
+<button type="button" aria-label="グミを左に回す"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M3 5v6h6M3.4 11a8.5 8.5 0 1 1 2 7"/></svg></button><span>ドラッグで回転</span><button type="button" aria-label="自動回転を止める">Ⅱ</button>
+</div></div><button id="show3d" aria-pressed="false">3Dで見る</button><span id="status" role="status"></span></div>
+<div aria-live="polite" aria-atomic="true" id="bio"></div></div>
+</section>
+<section id="play" class="block">
+<h2><small>HOW TO PLAY</small>あそび方</h2>
+<ol>
+<li><img src="assets/icon_qr.webp" alt=""><h3><span class="seal" aria-label="1" role="img"><svg aria-hidden="true" viewBox="125 -813 326 887"><path fill="currentColor" d="M431 74 268 59Q273 1 277.5 -71.0Q282 -143 285.0 -219.0Q288 -295 289.5 -365.0Q291 -435 292.0 -489.0Q293 -543 293 -571Q293 -581 291 -581Q288 -581 281 -570Q271 -554 260.0 -532.5Q249 -511 241 -494L125 -609Q184 -706 241.5 -759.5Q299 -813 345 -813Q383 -813 404.0 -795.0Q425 -777 435.5 -747.0Q446 -717 448.5 -681.0Q451 -645 451 -609Q451 -593 450.5 -543.5Q450 -494 449.0 -422.0Q448 -350 446.0 -265.5Q444 -181 440.0 -93.5Q436 -6 431 74Z"/></svg></span>部屋に集まる</h3><p>ひとりが<wbr>部屋を作ったら、<wbr>みんなは<wbr>そのスマホの<wbr>QRを読みます。</p></li>
+<li><img src="assets/icon_skill_gummy.webp" alt=""><h3><span class="seal" aria-label="2" role="img"><svg aria-hidden="true" viewBox="58 -810 617 886"><path fill="currentColor" d="M100 76Q90 37 78.5 -4.0Q67 -45 58 -76Q169 -138 251.5 -210.0Q334 -282 387.5 -353.0Q441 -424 467.5 -482.0Q494 -540 494 -573Q494 -611 468.5 -632.5Q443 -654 400 -654Q341 -654 280.5 -612.0Q220 -570 168 -493L63 -619Q108 -673 158.5 -716.0Q209 -759 267.0 -784.5Q325 -810 391 -810Q463 -810 523.0 -785.0Q583 -760 619.0 -710.0Q655 -660 655 -586Q655 -516 619.0 -434.5Q583 -353 519.0 -271.5Q455 -190 373 -120Q406 -121 440 -121Q506 -121 561.0 -113.5Q616 -106 675 -91L642 63Q593 51 538.0 43.0Q483 35 412 35Q328 35 245.0 44.5Q162 54 100 76Z"/></svg></span>キャラを選ぶ</h3><p>服の色を<wbr>登録して、<wbr>お気に入りの<wbr>キャラで<wbr>スタート。</p></li>
+<li><img src="assets/weapon_rifle.webp" alt=""><h3><span class="seal" aria-label="3" role="img"><svg aria-hidden="true" viewBox="63 -813 630 890"><path fill="currentColor" d="M378 77Q271 77 195.0 42.5Q119 8 63 -37L142 -180Q176 -144 218.5 -123.5Q261 -103 303.5 -94.5Q346 -86 378 -86Q440 -86 480.5 -115.5Q521 -145 521 -191Q521 -224 498.5 -250.0Q476 -276 437.0 -290.5Q398 -305 348 -305H334Q317 -305 299.5 -304.0Q282 -303 265 -301L262 -375L255 -459Q377 -464 442.0 -496.5Q507 -529 507 -583Q507 -612 470.5 -631.5Q434 -651 377 -651Q273 -651 170 -576L88 -720Q132 -752 183.0 -772.5Q234 -793 285.0 -803.0Q336 -813 379 -813Q467 -813 532.0 -785.5Q597 -758 633.0 -708.0Q669 -658 669 -590Q669 -512 635.5 -464.0Q602 -416 544 -389Q610 -361 651.5 -309.0Q693 -257 693 -186Q693 -125 667.0 -76.5Q641 -28 596.5 6.5Q552 41 495.5 59.0Q439 77 378 77Z"/></svg></span>相手をねらう</h3><p>カメラで<wbr>相手をねらって<wbr>発射！<br><span>QRボタン</span>を押しながら<wbr>カードを映します。</p></li>
+</ol>
+<div class="ready"><img src="assets/icon_shield.webp" alt=""><h3>対戦に必要なもの</h3>
+<p>ひとりに<wbr>スマホ1台と、<wbr>みんなでつなぐ<wbr>家のWi-Fi。<br>ルールに合わせて、<wbr>QRカードを<wbr>紙に印刷します。</p>
+<strong>走らず、周りを確認。<wbr>人や家具から離れて遊びましょう。</strong></div>
+</section>
+<section id="items" class="block">
+<h2><small>ITEMS</small>アイテムと武器</h2>
+<p>カードを映すと、<wbr>お菓子が飛び出します。</p>
+<div class="pickup">
+<div class="phoneScene" aria-hidden="true">
+<div class="phone"><div class="qr"><img src="assets/icon_qr.webp" alt=""></div></div>
+<img src="assets/spin_super.webp" id="prize" alt="">
+<img class="spark one" src="assets/bit_star.webp" alt=""><img class="spark two" src="assets/bit_star.webp" alt="">
+</div>
+<div class="picklist" role="group" aria-label="スマホに映すアイテムを選ぶ">
+<h3>カードの効果</h3>
+<button data-prize="super" aria-pressed="true"><img src="assets/icon_parfait.webp" alt=""><span><b>スーパーパフェ</b>全回復＋ウルト満タン！</span><span class="seal" aria-label="5秒" role="img"><svg aria-hidden="true" viewBox="67 -854 1694 950"><path fill="currentColor" d="M276 -278 112 -288Q117 -344 125.0 -409.5Q133 -475 141.5 -543.5Q150 -612 159.0 -678.0Q168 -744 176 -800L341 -796Q339 -786 337 -774Q385 -777 439.0 -779.5Q493 -782 544.0 -783.0Q595 -784 633 -784Q652 -784 667.0 -783.5Q682 -783 691 -783L683 -619Q664 -620 644.0 -620.0Q624 -620 601 -620Q533 -620 458.0 -617.0Q383 -614 313 -608Q309 -576 305.5 -543.0Q302 -510 298 -478Q334 -496 371.5 -502.0Q409 -508 443 -508Q525 -508 586.5 -474.5Q648 -441 682.0 -381.0Q716 -321 716 -241Q716 -142 676.5 -70.5Q637 1 563.5 39.5Q490 78 388 78Q294 78 207.5 35.5Q121 -7 67 -81L178 -202Q277 -85 389 -85Q469 -85 511.0 -125.0Q553 -165 553 -238Q553 -296 519.0 -327.0Q485 -358 421 -358Q367 -358 337.0 -342.0Q307 -326 293.5 -307.0Q280 -288 276 -278ZM1537 -344Q1537 -297 1527.5 -266.5Q1518 -236 1489 -218Q1461 -201 1425.5 -195.5Q1390 -190 1346 -190Q1342 -221 1328.5 -262.5Q1315 -304 1300 -333Q1323 -332 1345.0 -332.0Q1367 -332 1376 -332Q1391 -332 1391 -346V-854H1537ZM1126 -186Q1119 -203 1108.0 -224.5Q1097 -246 1084 -268V95H943V-214Q923 -168 901.0 -128.0Q879 -88 855 -56Q845 -88 825.5 -128.0Q806 -168 789 -196Q828 -242 863.5 -308.0Q899 -374 924 -439H810V-574H943V-669Q915 -665 888.0 -660.5Q861 -656 835 -653Q831 -677 819.0 -709.5Q807 -742 795 -764Q878 -778 961.0 -799.5Q1044 -821 1103 -847L1199 -735Q1172 -725 1143.0 -716.0Q1114 -707 1084 -699V-574H1180V-448Q1204 -497 1219.5 -557.5Q1235 -618 1243 -680L1381 -657Q1366 -561 1337.0 -472.0Q1308 -383 1270 -324Q1256 -334 1233.0 -347.0Q1210 -360 1186.5 -372.5Q1163 -385 1146 -392Q1154 -403 1161.0 -414.5Q1168 -426 1175 -439H1084V-427Q1094 -419 1112.0 -401.5Q1130 -384 1149.5 -363.5Q1169 -343 1185.0 -325.5Q1201 -308 1208 -300ZM1626 -361Q1622 -401 1609.5 -451.5Q1597 -502 1579.5 -554.5Q1562 -607 1541 -652L1667 -693Q1689 -648 1708.0 -597.0Q1727 -546 1741.0 -496.5Q1755 -447 1761 -407ZM1718 -322Q1681 -197 1617.0 -116.0Q1553 -35 1459.0 14.5Q1365 64 1236 96Q1226 63 1203.5 24.5Q1181 -14 1158 -40Q1270 -58 1352.0 -93.5Q1434 -129 1489.5 -192.0Q1545 -255 1576 -356Z"/></svg></span></button>
+<button data-prize="shield" aria-pressed="false"><img src="assets/icon_shield.webp" alt=""><span><b>シールドグミ</b>シールドが50ふえる。</span><span class="seal" aria-label="2秒" role="img"><svg aria-hidden="true" viewBox="58 -854 1664 950"><path fill="currentColor" d="M100 76Q90 37 78.5 -4.0Q67 -45 58 -76Q169 -138 251.5 -210.0Q334 -282 387.5 -353.0Q441 -424 467.5 -482.0Q494 -540 494 -573Q494 -611 468.5 -632.5Q443 -654 400 -654Q341 -654 280.5 -612.0Q220 -570 168 -493L63 -619Q108 -673 158.5 -716.0Q209 -759 267.0 -784.5Q325 -810 391 -810Q463 -810 523.0 -785.0Q583 -760 619.0 -710.0Q655 -660 655 -586Q655 -516 619.0 -434.5Q583 -353 519.0 -271.5Q455 -190 373 -120Q406 -121 440 -121Q506 -121 561.0 -113.5Q616 -106 675 -91L642 63Q593 51 538.0 43.0Q483 35 412 35Q328 35 245.0 44.5Q162 54 100 76ZM1498 -344Q1498 -297 1488.5 -266.5Q1479 -236 1450 -218Q1422 -201 1386.5 -195.5Q1351 -190 1307 -190Q1303 -221 1289.5 -262.5Q1276 -304 1261 -333Q1284 -332 1306.0 -332.0Q1328 -332 1337 -332Q1352 -332 1352 -346V-854H1498ZM1087 -186Q1080 -203 1069.0 -224.5Q1058 -246 1045 -268V95H904V-214Q884 -168 862.0 -128.0Q840 -88 816 -56Q806 -88 786.5 -128.0Q767 -168 750 -196Q789 -242 824.5 -308.0Q860 -374 885 -439H771V-574H904V-669Q876 -665 849.0 -660.5Q822 -656 796 -653Q792 -677 780.0 -709.5Q768 -742 756 -764Q839 -778 922.0 -799.5Q1005 -821 1064 -847L1160 -735Q1133 -725 1104.0 -716.0Q1075 -707 1045 -699V-574H1141V-448Q1165 -497 1180.5 -557.5Q1196 -618 1204 -680L1342 -657Q1327 -561 1298.0 -472.0Q1269 -383 1231 -324Q1217 -334 1194.0 -347.0Q1171 -360 1147.5 -372.5Q1124 -385 1107 -392Q1115 -403 1122.0 -414.5Q1129 -426 1136 -439H1045V-427Q1055 -419 1073.0 -401.5Q1091 -384 1110.5 -363.5Q1130 -343 1146.0 -325.5Q1162 -308 1169 -300ZM1587 -361Q1583 -401 1570.5 -451.5Q1558 -502 1540.5 -554.5Q1523 -607 1502 -652L1628 -693Q1650 -648 1669.0 -597.0Q1688 -546 1702.0 -496.5Q1716 -447 1722 -407ZM1679 -322Q1642 -197 1578.0 -116.0Q1514 -35 1420.0 14.5Q1326 64 1197 96Q1187 63 1164.5 24.5Q1142 -14 1119 -40Q1231 -58 1313.0 -93.5Q1395 -129 1450.5 -192.0Q1506 -255 1537 -356Z"/></svg></span></button>
+<button data-prize="heal" aria-pressed="false"><img src="assets/icon_heart.webp" alt=""><span><b>回復キャンディ</b>体力が50もどる。</span><span class="seal" aria-label="2秒" role="img"><svg aria-hidden="true" viewBox="58 -854 1664 950"><path fill="currentColor" d="M100 76Q90 37 78.5 -4.0Q67 -45 58 -76Q169 -138 251.5 -210.0Q334 -282 387.5 -353.0Q441 -424 467.5 -482.0Q494 -540 494 -573Q494 -611 468.5 -632.5Q443 -654 400 -654Q341 -654 280.5 -612.0Q220 -570 168 -493L63 -619Q108 -673 158.5 -716.0Q209 -759 267.0 -784.5Q325 -810 391 -810Q463 -810 523.0 -785.0Q583 -760 619.0 -710.0Q655 -660 655 -586Q655 -516 619.0 -434.5Q583 -353 519.0 -271.5Q455 -190 373 -120Q406 -121 440 -121Q506 -121 561.0 -113.5Q616 -106 675 -91L642 63Q593 51 538.0 43.0Q483 35 412 35Q328 35 245.0 44.5Q162 54 100 76ZM1498 -344Q1498 -297 1488.5 -266.5Q1479 -236 1450 -218Q1422 -201 1386.5 -195.5Q1351 -190 1307 -190Q1303 -221 1289.5 -262.5Q1276 -304 1261 -333Q1284 -332 1306.0 -332.0Q1328 -332 1337 -332Q1352 -332 1352 -346V-854H1498ZM1087 -186Q1080 -203 1069.0 -224.5Q1058 -246 1045 -268V95H904V-214Q884 -168 862.0 -128.0Q840 -88 816 -56Q806 -88 786.5 -128.0Q767 -168 750 -196Q789 -242 824.5 -308.0Q860 -374 885 -439H771V-574H904V-669Q876 -665 849.0 -660.5Q822 -656 796 -653Q792 -677 780.0 -709.5Q768 -742 756 -764Q839 -778 922.0 -799.5Q1005 -821 1064 -847L1160 -735Q1133 -725 1104.0 -716.0Q1075 -707 1045 -699V-574H1141V-448Q1165 -497 1180.5 -557.5Q1196 -618 1204 -680L1342 -657Q1327 -561 1298.0 -472.0Q1269 -383 1231 -324Q1217 -334 1194.0 -347.0Q1171 -360 1147.5 -372.5Q1124 -385 1107 -392Q1115 -403 1122.0 -414.5Q1129 -426 1136 -439H1045V-427Q1055 -419 1073.0 -401.5Q1091 -384 1110.5 -363.5Q1130 -343 1146.0 -325.5Q1162 -308 1169 -300ZM1587 -361Q1583 -401 1570.5 -451.5Q1558 -502 1540.5 -554.5Q1523 -607 1502 -652L1628 -693Q1650 -648 1669.0 -597.0Q1688 -546 1702.0 -496.5Q1716 -447 1722 -407ZM1679 -322Q1642 -197 1578.0 -116.0Q1514 -35 1420.0 14.5Q1326 64 1197 96Q1187 63 1164.5 24.5Q1142 -14 1119 -40Q1231 -58 1313.0 -93.5Q1395 -129 1450.5 -192.0Q1506 -255 1537 -356Z"/></svg></span></button>
+<p>秒数はカードを映す時間です。<br>パフェは1試合に1回。<wbr>オニは100回復。<br>武器リレーの「はんぶん」では、<wbr>50の代わりに25です。</p>
+</div></div>
+<div class="armory">
+<h3>武器は3秒で入手</h3>
+<ul class="weapons">
+<li><img loading="lazy" src="assets/weapon_rifle.webp" alt=""><div><b>グミライフル</b>3つくっつくと破裂。</div></li>
+<li><img loading="lazy" src="assets/weapon_burst.webp" alt=""><div><b>ホイップバースト</b>1回で3連射！</div></li>
+<li><img loading="lazy" src="assets/weapon_smg.webp" alt=""><div><b>ラムネSMG</b>押したままで連射。</div></li>
+<li><img loading="lazy" src="assets/weapon_shotgun.webp" alt=""><div><b>ポップコーンショットガン</b>近くの相手に強い。</div></li>
+<li><img loading="lazy" src="assets/weapon_sniper.webp" alt=""><div><b>キャンディスナイパー</b>強い1発をねらいます。</div></li>
+</ul><h4>使い切りの強い武器</h4><ul class="power">
+<li><img loading="lazy" src="assets/weapon_gatling.webp" alt=""><div><b>ソーダガトリング</b>45発！ 撃つほどゆれる。</div></li>
+<li><img loading="lazy" src="assets/weapon_launcher.webp" alt=""><div><b>マシュマロランチャー</b>4発！ 味方に当てると回復。</div></li>
+</ul></div><a class="guide" href="details.html">ゲームのしくみを読む →</a></section>
+<section id="modes" class="block">
+<h2><small>GAME MODES</small>8つの対戦モード</h2>
+<p>対戦は最大8人。<wbr>ひとりでも<wbr>練習できます。</p>
+<div class="modes">
+<article><img loading="lazy" src="assets/icon_mode.webp" alt=""><div><b>個人戦</b><h3>つまみぐいバトル</h3>相手を倒した数で<wbr>競います。</div></article>
+<article><div class="pair"><img loading="lazy" src="assets/icon_fire.webp" alt=""><img loading="lazy" src="assets/icon_fire.webp" alt=""></div><div><b>チーム戦</b><h3>ベリーベリー合戦</h3>チームで<wbr>倒した数を<wbr>競います。</div></article>
+<article><img loading="lazy" src="assets/icon_life.webp" alt=""><div><b>バトロワ</b><h3>さいごのひとつぶ</h3>最後まで残った人が勝ち。</div></article>
+<article><div class="pair"><img loading="lazy" src="assets/icon_heart.webp" alt=""><img loading="lazy" src="assets/icon_heart.webp" alt=""></div><div><b>チームバトロワ</b><h3>さいごのひとふくろ</h3>相手チームを<wbr>全員倒せば勝ち。</div></article>
+<article><img loading="lazy" src="assets/icon_skill_pop.webp" alt=""><div><b>オニごっこ</b><h3>はらぺこオニごっこ</h3>オニから<wbr>逃げ切るか、<wbr>オニを倒せば勝ち。</div></article>
+<article><img loading="lazy" src="assets/icon_castle.webp" alt=""><div><b>攻城戦</b><h3>お菓子の城をまもれ！</h3>お城のQRを<wbr>読むチームと、<wbr>守るチームで<wbr>勝負。</div></article>
+<article><div class="pair"><img loading="lazy" src="assets/dart_board.webp" alt=""><img loading="lazy" src="assets/weapon_rifle.webp" alt=""></div><div><b>おそろいバトル</b><h3>みんなおそろい</h3>全員が同じ<wbr>キャラと武器で<wbr>勝負！</div></article>
+<article><div class="pair"><img loading="lazy" src="assets/weapon_pistol.webp" alt=""><img loading="lazy" src="assets/weapon_smg.webp" alt=""></div><div><b>武器リレー</b><h3>おかわりリレー</h3>倒すたびに<wbr>武器が交代。<wbr>先に6人倒せば勝ち。</div></article>
+</div>
+</section>
+</main>
+<footer><img loading="lazy" src="assets/title.webp" alt="お菓子の世界に集まった5人"><p>スマホでお菓子を撃ち合おう！</p>
+<a href="https://hanageouji58-svg.github.io/app-policies/sweets-buster/">プライバシー・素材について ↗</a></footer>
+</body></html>
