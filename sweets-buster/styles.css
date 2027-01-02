@@ -49,3 +49,10 @@ li { margin: 0.25rem 0; }
   .hero, .card { padding: 0.8rem; }
   h2 { font-size: 1.2rem; }
 }
+
+:root:lang(en) { font-family: system-ui, sans-serif; }
+:lang(zh-Hant) { font-family: "PingFang TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif; }
+:lang(zh-Hans) { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+.languages { gap: 0.25rem 0.8rem; }
+.languages a { font-size: 0.82rem; padding-block: 0.2rem; }
+.languages a:lang(ja) { font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; }
